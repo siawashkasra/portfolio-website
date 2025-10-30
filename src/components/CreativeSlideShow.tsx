@@ -43,25 +43,27 @@ const CreativeSlideShow: React.FC = () => {
 
   const renderSlideContent = () => {
     const slide = slides[currentSlide];
-    
+
     switch (slide.type) {
       case 'hero':
         return (
-          <div style={{ 
-            display: 'flex', 
-            flexDirection: 'column', 
-            alignItems: 'center', 
+          <div style={{
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
             justifyContent: 'center',
             textAlign: 'center',
             height: '100%',
-            padding: '0 2rem'
+            padding: '0 2rem',
+            position: 'relative'
           }}>
+
             {/* Main Title */}
             <div style={{ marginBottom: '1.5rem' }}>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(3rem, 10vw, 6rem)', 
-                fontWeight: '900', 
+                fontSize: 'clamp(3rem, 10vw, 6rem)',
+                fontWeight: '900',
                 margin: '0',
                 color: '#2c2c2c',
                 lineHeight: '0.8',
@@ -70,18 +72,18 @@ const CreativeSlideShow: React.FC = () => {
               }}>
                 HELLO
               </h1>
-              <div style={{ 
-                display: 'flex', 
-                alignItems: 'baseline', 
+              <div style={{
+                display: 'flex',
+                alignItems: 'baseline',
                 justifyContent: 'center',
                 gap: '0.75rem',
                 flexWrap: 'wrap',
                 margin: '0.5rem 0'
               }}>
-                <span style={{ 
+                <span style={{
                   fontFamily: 'Montserrat, sans-serif',
-                  fontSize: 'clamp(1.5rem, 5vw, 3rem)', 
-                  fontWeight: '300', 
+                  fontSize: 'clamp(1.5rem, 5vw, 3rem)',
+                  fontWeight: '300',
                   color: '#666',
                   textTransform: 'lowercase'
                 }}>
@@ -98,17 +100,17 @@ const CreativeSlideShow: React.FC = () => {
                   textTransform: 'uppercase',
                   letterSpacing: '-0.02em'
                 }}>
-                  SIAWASH KASRA
+                  SIAWASH
                 </span>
               </div>
             </div>
 
             {/* Subtitle */}
             <div style={{ marginBottom: '1.5rem', textAlign: 'center' }}>
-              <p style={{ 
+              <p style={{
                 fontFamily: 'Poppins, sans-serif',
-                fontSize: 'clamp(1.25rem, 3vw, 2rem)', 
-                fontWeight: '700', 
+                fontSize: 'clamp(1.25rem, 3vw, 2rem)',
+                fontWeight: '700',
                 color: '#2c2c2c',
                 textTransform: 'uppercase',
                 letterSpacing: '0.1em',
@@ -116,10 +118,10 @@ const CreativeSlideShow: React.FC = () => {
               }}>
                 COMPUTER SCIENTIST
               </p>
-              <p style={{ 
+              <p style={{
                 fontFamily: 'Poppins, sans-serif',
-                fontSize: 'clamp(1rem, 2.5vw, 1.5rem)', 
-                fontWeight: '300', 
+                fontSize: 'clamp(1rem, 2.5vw, 1.5rem)',
+                fontWeight: '300',
                 color: '#8b5cf6',
                 textTransform: 'uppercase',
                 letterSpacing: '0.1em',
@@ -130,10 +132,10 @@ const CreativeSlideShow: React.FC = () => {
             </div>
 
             {/* Description */}
-            <p style={{ 
+            <p style={{
               fontFamily: 'Inter, sans-serif',
-              fontSize: 'clamp(0.875rem, 2vw, 1.125rem)', 
-              color: '#666', 
+              fontSize: 'clamp(0.875rem, 2vw, 1.125rem)',
+              color: '#666',
               lineHeight: '1.5',
               fontWeight: '400',
               maxWidth: '450px',
@@ -154,10 +156,10 @@ const CreativeSlideShow: React.FC = () => {
                 <a
                   key={index}
                   href={social.href}
-                  style={{ 
-                    padding: '0.75rem', 
-                    backgroundColor: 'rgba(255,255,255,0.9)', 
-                    borderRadius: '50%', 
+                  style={{
+                    padding: '0.75rem',
+                    backgroundColor: 'rgba(255,255,255,0.9)',
+                    borderRadius: '50%',
                     color: '#2c2c2c',
                     textDecoration: 'none',
                     transition: 'all 0.3s ease',
@@ -175,20 +177,20 @@ const CreativeSlideShow: React.FC = () => {
 
       case 'about':
         return (
-          <div style={{ 
-            display: 'flex', 
-            flexDirection: 'column', 
-            alignItems: 'center', 
+          <div style={{
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
             justifyContent: 'center',
             textAlign: 'center',
             height: '100%',
             padding: '0 2rem'
           }}>
             <div style={{ marginBottom: '2rem' }}>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(3rem, 8vw, 5rem)', 
-                fontWeight: '900', 
+                fontSize: 'clamp(3rem, 8vw, 5rem)',
+                fontWeight: '900',
                 margin: '0',
                 color: '#2c2c2c',
                 lineHeight: '0.8',
@@ -197,10 +199,10 @@ const CreativeSlideShow: React.FC = () => {
               }}>
                 ABOUT
               </h1>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(2.5rem, 6vw, 4rem)', 
-                fontWeight: '300', 
+                fontSize: 'clamp(2.5rem, 6vw, 4rem)',
+                fontWeight: '300',
                 margin: '0',
                 color: '#8b5cf6',
                 lineHeight: '0.8',
@@ -211,10 +213,10 @@ const CreativeSlideShow: React.FC = () => {
               </h1>
             </div>
 
-            <p style={{ 
+            <p style={{
               fontFamily: 'Poppins, sans-serif',
-              fontSize: 'clamp(1rem, 2.5vw, 1.5rem)', 
-              fontWeight: '600', 
+              fontSize: 'clamp(1rem, 2.5vw, 1.5rem)',
+              fontWeight: '600',
               color: '#2c2c2c',
               textTransform: 'uppercase',
               letterSpacing: '0.05em',
@@ -223,24 +225,24 @@ const CreativeSlideShow: React.FC = () => {
               10+ YEARS OF TECHNICAL EXCELLENCE
             </p>
 
-            <p style={{ 
+            <p style={{
               fontFamily: 'Inter, sans-serif',
-              fontSize: 'clamp(0.875rem, 2vw, 1.125rem)', 
-              color: '#666', 
+              fontSize: 'clamp(0.875rem, 2vw, 1.125rem)',
+              color: '#666',
               lineHeight: '1.5',
               fontWeight: '400',
               maxWidth: '500px',
               textAlign: 'center',
               marginBottom: '2rem'
             }}>
-              Computer Scientist and AI Researcher with extensive experience in software engineering, 
-              technical consulting, and content creation. Currently leading AI innovation at Orhan Technology 
+              Computer Scientist and AI Researcher with extensive experience in software engineering,
+              technical consulting, and content creation. Currently leading AI innovation at Orhan Technology
               and sharing insights through The AI Odyssey.
             </p>
 
-            <div style={{ 
-              display: 'grid', 
-              gridTemplateColumns: 'repeat(3, 1fr)', 
+            <div style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(3, 1fr)',
               gap: '1.5rem',
               width: '100%',
               maxWidth: '500px'
@@ -251,19 +253,19 @@ const CreativeSlideShow: React.FC = () => {
                 { number: '3', label: 'COMPANIES' }
               ].map((stat, index) => (
                 <div key={index} style={{ textAlign: 'center' }}>
-                  <div style={{ 
+                  <div style={{
                     fontFamily: 'Montserrat, sans-serif',
-                    fontSize: 'clamp(1.75rem, 4vw, 2.5rem)', 
-                    fontWeight: '900', 
+                    fontSize: 'clamp(1.75rem, 4vw, 2.5rem)',
+                    fontWeight: '900',
                     color: '#8b5cf6',
                     marginBottom: '0.5rem',
                     lineHeight: '1'
                   }}>
                     {stat.number}
                   </div>
-                  <div style={{ 
+                  <div style={{
                     fontFamily: 'Poppins, sans-serif',
-                    fontSize: 'clamp(0.75rem, 1.5vw, 0.875rem)', 
+                    fontSize: 'clamp(0.75rem, 1.5vw, 0.875rem)',
                     color: '#666',
                     textTransform: 'uppercase',
                     letterSpacing: '0.1em',
@@ -279,20 +281,20 @@ const CreativeSlideShow: React.FC = () => {
 
       case 'projects':
         return (
-          <div style={{ 
-            display: 'flex', 
-            flexDirection: 'column', 
-            alignItems: 'center', 
+          <div style={{
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
             justifyContent: 'center',
             textAlign: 'center',
             height: '100%',
             padding: '0 2rem'
           }}>
             <div style={{ marginBottom: '2rem' }}>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(2.5rem, 7vw, 4.5rem)', 
-                fontWeight: '900', 
+                fontSize: 'clamp(2.5rem, 7vw, 4.5rem)',
+                fontWeight: '900',
                 margin: '0',
                 color: '#2c2c2c',
                 lineHeight: '0.8',
@@ -301,10 +303,10 @@ const CreativeSlideShow: React.FC = () => {
               }}>
                 FEATURED
               </h1>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(2.5rem, 7vw, 4.5rem)', 
-                fontWeight: '300', 
+                fontSize: 'clamp(2.5rem, 7vw, 4.5rem)',
+                fontWeight: '300',
                 margin: '0',
                 color: '#e91e63',
                 lineHeight: '0.8',
@@ -315,10 +317,10 @@ const CreativeSlideShow: React.FC = () => {
               </h1>
             </div>
 
-            <p style={{ 
+            <p style={{
               fontFamily: 'Poppins, sans-serif',
-              fontSize: 'clamp(0.875rem, 2vw, 1.25rem)', 
-              fontWeight: '600', 
+              fontSize: 'clamp(0.875rem, 2vw, 1.25rem)',
+              fontWeight: '600',
               color: '#2c2c2c',
               textTransform: 'uppercase',
               letterSpacing: '0.05em',
@@ -327,8 +329,8 @@ const CreativeSlideShow: React.FC = () => {
               CREATIVE SOLUTIONS & INNOVATIONS
             </p>
 
-            <div style={{ 
-              display: 'grid', 
+            <div style={{
+              display: 'grid',
               gap: '1.25rem',
               width: '100%',
               maxWidth: '650px'
@@ -338,17 +340,17 @@ const CreativeSlideShow: React.FC = () => {
                 { name: 'GAP PODCAST', tech: 'Audio Production • Content Creation • Hosting', color: '#10b981' },
                 { name: 'ORHAN TECHNOLOGY', tech: 'Technical Consulting • AI Solutions • Strategy', color: '#6366f1' }
               ].map((project, index) => (
-                <div key={index} style={{ 
-                  backgroundColor: 'rgba(255,255,255,0.9)', 
-                  padding: '1.5rem', 
+                <div key={index} style={{
+                  backgroundColor: 'rgba(255,255,255,0.9)',
+                  padding: '1.5rem',
                   borderRadius: '1rem',
                   textAlign: 'left',
                   borderLeft: `5px solid ${project.color}`
                 }}>
-                  <h3 style={{ 
+                  <h3 style={{
                     fontFamily: 'Montserrat, sans-serif',
-                    fontSize: 'clamp(1rem, 2.5vw, 1.25rem)', 
-                    fontWeight: '900', 
+                    fontSize: 'clamp(1rem, 2.5vw, 1.25rem)',
+                    fontWeight: '900',
                     color: '#2c2c2c',
                     marginBottom: '0.5rem',
                     textTransform: 'uppercase',
@@ -356,9 +358,9 @@ const CreativeSlideShow: React.FC = () => {
                   }}>
                     {project.name}
                   </h3>
-                  <p style={{ 
+                  <p style={{
                     fontFamily: 'Inter, sans-serif',
-                    fontSize: 'clamp(0.75rem, 1.5vw, 0.875rem)', 
+                    fontSize: 'clamp(0.75rem, 1.5vw, 0.875rem)',
                     color: '#666',
                     fontWeight: '500',
                     textTransform: 'uppercase',
@@ -374,20 +376,20 @@ const CreativeSlideShow: React.FC = () => {
 
       case 'skills':
         return (
-          <div style={{ 
-            display: 'flex', 
-            flexDirection: 'column', 
-            alignItems: 'center', 
+          <div style={{
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
             justifyContent: 'center',
             textAlign: 'center',
             height: '100%',
             padding: '0 2rem'
           }}>
             <div style={{ marginBottom: '2rem' }}>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(2.5rem, 7vw, 4.5rem)', 
-                fontWeight: '900', 
+                fontSize: 'clamp(2.5rem, 7vw, 4.5rem)',
+                fontWeight: '900',
                 margin: '0',
                 color: '#2c2c2c',
                 lineHeight: '0.8',
@@ -396,10 +398,10 @@ const CreativeSlideShow: React.FC = () => {
               }}>
                 SKILLS &
               </h1>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(2.5rem, 7vw, 4.5rem)', 
-                fontWeight: '300', 
+                fontSize: 'clamp(2.5rem, 7vw, 4.5rem)',
+                fontWeight: '300',
                 margin: '0',
                 color: '#e91e63',
                 lineHeight: '0.8',
@@ -410,8 +412,8 @@ const CreativeSlideShow: React.FC = () => {
               </h1>
             </div>
 
-            <div style={{ 
-              display: 'grid', 
+            <div style={{
+              display: 'grid',
               gap: '1.5rem',
               width: '100%',
               maxWidth: '550px'
@@ -421,21 +423,21 @@ const CreativeSlideShow: React.FC = () => {
                 { name: 'JAVASCRIPT & SQL', level: 90, color: '#10b981' },
                 { name: 'TECHNICAL CONSULTING', level: 92, color: '#6366f1' }
               ].map((skill, index) => (
-                <div key={index} style={{ 
-                  backgroundColor: 'rgba(255,255,255,0.9)', 
-                  padding: '1.5rem', 
+                <div key={index} style={{
+                  backgroundColor: 'rgba(255,255,255,0.9)',
+                  padding: '1.5rem',
                   borderRadius: '1rem',
                   textAlign: 'left'
                 }}>
-                  <div style={{ 
-                    display: 'flex', 
-                    justifyContent: 'space-between', 
+                  <div style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
                     alignItems: 'center',
                     marginBottom: '0.75rem'
                   }}>
-                    <span style={{ 
+                    <span style={{
                       fontFamily: 'Montserrat, sans-serif',
-                      fontWeight: '700', 
+                      fontWeight: '700',
                       color: '#2c2c2c',
                       fontSize: 'clamp(0.875rem, 2vw, 1.125rem)',
                       textTransform: 'uppercase',
@@ -443,25 +445,25 @@ const CreativeSlideShow: React.FC = () => {
                     }}>
                       {skill.name}
                     </span>
-                    <span style={{ 
+                    <span style={{
                       fontFamily: 'Montserrat, sans-serif',
-                      color: skill.color, 
+                      color: skill.color,
                       fontWeight: '900',
                       fontSize: 'clamp(1rem, 2.5vw, 1.25rem)'
                     }}>
                       {skill.level}%
                     </span>
                   </div>
-                  <div style={{ 
-                    width: '100%', 
-                    height: '6px', 
-                    backgroundColor: '#e5e7eb', 
+                  <div style={{
+                    width: '100%',
+                    height: '6px',
+                    backgroundColor: '#e5e7eb',
                     borderRadius: '3px',
                     overflow: 'hidden'
                   }}>
-                    <div style={{ 
-                      width: `${skill.level}%`, 
-                      height: '100%', 
+                    <div style={{
+                      width: `${skill.level}%`,
+                      height: '100%',
                       backgroundColor: skill.color,
                       borderRadius: '3px',
                       transition: 'width 1s ease-out'
@@ -475,20 +477,20 @@ const CreativeSlideShow: React.FC = () => {
 
       case 'contact':
         return (
-          <div style={{ 
-            display: 'flex', 
-            flexDirection: 'column', 
-            alignItems: 'center', 
+          <div style={{
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
             justifyContent: 'center',
             textAlign: 'center',
             height: '100%',
             padding: '0 2rem'
           }}>
             <div style={{ marginBottom: '1.5rem' }}>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(2.25rem, 6vw, 4.5rem)', 
-                fontWeight: '900', 
+                fontSize: 'clamp(2.25rem, 6vw, 4.5rem)',
+                fontWeight: '900',
                 margin: '0',
                 color: '#2c2c2c',
                 lineHeight: '0.8',
@@ -497,10 +499,10 @@ const CreativeSlideShow: React.FC = () => {
               }}>
                 LET'S
               </h1>
-              <h1 style={{ 
+              <h1 style={{
                 fontFamily: 'Montserrat, sans-serif',
-                fontSize: 'clamp(2.25rem, 6vw, 4.5rem)', 
-                fontWeight: '300', 
+                fontSize: 'clamp(2.25rem, 6vw, 4.5rem)',
+                fontWeight: '300',
                 margin: '0',
                 color: '#e91e63',
                 lineHeight: '0.8',
@@ -511,10 +513,10 @@ const CreativeSlideShow: React.FC = () => {
               </h1>
             </div>
 
-            <p style={{ 
+            <p style={{
               fontFamily: 'Poppins, sans-serif',
-              fontSize: 'clamp(1rem, 2.5vw, 1.5rem)', 
-              fontWeight: '600', 
+              fontSize: 'clamp(1rem, 2.5vw, 1.5rem)',
+              fontWeight: '600',
               color: '#2c2c2c',
               textTransform: 'uppercase',
               letterSpacing: '0.05em',
@@ -523,56 +525,56 @@ const CreativeSlideShow: React.FC = () => {
               READY TO START YOUR PROJECT?
             </p>
 
-            <div style={{ 
-              display: 'grid', 
+            <div style={{
+              display: 'grid',
               gap: '1.25rem',
               width: '100%',
               maxWidth: '500px',
               marginBottom: '1.5rem'
             }}>
               {[
-                { 
-                  icon: '📧', 
-                  title: 'EMAIL', 
+                {
+                  icon: '📧',
+                  title: 'EMAIL',
                   value: 'siawash.kasra@example.com',
                   color: '#8b5cf6'
                 },
-                { 
-                  icon: '💼', 
-                  title: 'LINKEDIN', 
+                {
+                  icon: '💼',
+                  title: 'LINKEDIN',
                   value: 'siawashkasra',
                   color: '#10b981'
                 },
-                { 
-                  icon: '📍', 
-                  title: 'LOCATION', 
+                {
+                  icon: '📍',
+                  title: 'LOCATION',
                   value: 'Kabul, Afghanistan',
                   color: '#6366f1'
                 }
               ].map((contact, index) => (
-                <div key={index} style={{ 
-                  backgroundColor: 'rgba(255,255,255,0.9)', 
-                  padding: '1.25rem', 
+                <div key={index} style={{
+                  backgroundColor: 'rgba(255,255,255,0.9)',
+                  padding: '1.25rem',
                   borderRadius: '1rem',
                   textAlign: 'left',
                   borderLeft: `5px solid ${contact.color}`,
                   transition: 'transform 0.3s ease',
                   cursor: 'pointer'
                 }}>
-                  <div style={{ 
-                    display: 'flex', 
+                  <div style={{
+                    display: 'flex',
                     alignItems: 'center',
                     marginBottom: '0.5rem'
                   }}>
-                    <span style={{ 
+                    <span style={{
                       fontSize: '1.25rem',
                       marginRight: '0.75rem'
                     }}>
                       {contact.icon}
                     </span>
-                    <span style={{ 
+                    <span style={{
                       fontFamily: 'Montserrat, sans-serif',
-                      fontWeight: '700', 
+                      fontWeight: '700',
                       color: '#2c2c2c',
                       fontSize: 'clamp(0.875rem, 2vw, 1rem)',
                       textTransform: 'uppercase',
@@ -581,9 +583,9 @@ const CreativeSlideShow: React.FC = () => {
                       {contact.title}
                     </span>
                   </div>
-                  <p style={{ 
+                  <p style={{
                     fontFamily: 'Inter, sans-serif',
-                    fontSize: 'clamp(0.75rem, 1.5vw, 0.875rem)', 
+                    fontSize: 'clamp(0.75rem, 1.5vw, 0.875rem)',
                     color: '#666',
                     fontWeight: '500',
                     margin: '0',
@@ -595,8 +597,8 @@ const CreativeSlideShow: React.FC = () => {
               ))}
             </div>
 
-            <div style={{ 
-              display: 'flex', 
+            <div style={{
+              display: 'flex',
               gap: '1.5rem',
               justifyContent: 'center',
               flexWrap: 'wrap'
@@ -643,9 +645,9 @@ const CreativeSlideShow: React.FC = () => {
   };
 
   return (
-    <div style={{ 
-      width: '100%', 
-      height: '100vh', 
+    <div style={{
+      width: '100%',
+      height: '100vh',
       position: 'relative',
       background: 'linear-gradient(135deg, #f5f1eb 0%, #e8ddd4 100%)',
       overflow: 'hidden'
@@ -671,8 +673,8 @@ const CreativeSlideShow: React.FC = () => {
             key={page.id}
             onClick={() => setCurrentSlide(page.id)}
             style={{
-              background: currentSlide === page.id 
-                ? 'linear-gradient(135deg, #8b5cf6 0%, #a855f7 100%)' 
+              background: currentSlide === page.id
+                ? 'linear-gradient(135deg, #8b5cf6 0%, #a855f7 100%)'
                 : 'rgba(255,255,255,0.9)',
               color: currentSlide === page.id ? 'white' : '#2c2c2c',
               border: 'none',
@@ -682,12 +684,12 @@ const CreativeSlideShow: React.FC = () => {
               transition: 'all 0.4s ease',
               textAlign: 'left',
               minWidth: '140px',
-              boxShadow: currentSlide === page.id 
-                ? '0 8px 25px rgba(139, 92, 246, 0.3)' 
+              boxShadow: currentSlide === page.id
+                ? '0 8px 25px rgba(139, 92, 246, 0.3)'
                 : '0 4px 20px rgba(0,0,0,0.1)',
               transform: currentSlide === page.id ? 'scale(1.05)' : 'scale(1)'
             }}
-            whileHover={{ 
+            whileHover={{
               scale: currentSlide === page.id ? 1.05 : 1.02,
               y: -2
             }}
@@ -725,8 +727,8 @@ const CreativeSlideShow: React.FC = () => {
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: -100 }}
         transition={{ duration: 0.6, ease: "easeInOut" }}
-        style={{ 
-          width: '100%', 
+        style={{
+          width: '100%',
           height: '100%',
           display: 'flex',
           alignItems: 'center',

@@ -48,6 +48,18 @@
   background-clip: text;
 }
 
+/* Profile image styles */
+.hero-profile-image {
+  transition: all 0.3s ease;
+  border: 3px solid rgba(139, 92, 246, 0.3);
+}
+
+.hero-profile-image:hover {
+  transform: scale(1.05);
+  border-color: rgba(139, 92, 246, 0.5);
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.2);
+}
+
 /* Typography */
 h1,
 h2,
